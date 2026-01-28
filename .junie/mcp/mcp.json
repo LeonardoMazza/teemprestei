@@ -1,0 +1,11 @@
+{
+    "mcpServers": {
+        "laravel-boost": {
+            "command": "C:\\Users\\leona\\.config\\herd\\bin\\php84\\php.exe",
+            "args": [
+                "W:\\teemprestei\\teemprestei\\artisan",
+                "boost:mcp"
+            ]
+        }
+    }
+}
